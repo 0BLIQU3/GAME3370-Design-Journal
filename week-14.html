@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME 3370 Design Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html">Design Journal</a> <!-- this adds a link back -->
+        <p>Trinidad Little, GAME 3370</p>
+    </header>
+
+    <main>
+        <a href="index.html">All entries</a>
+        <h1>Legend of the Outlaw Mage</h1>
+        <blockquote>What do your tool, accessibility, playtesting, and technology choices reveal about your developing role as a game designer? Use evidence from a playtest or accessibility audit to identify one design assumption you need to revise. Explain the tradeoff involved and who benefits (or may still be excluded) by your decision.</blockquote>
+
+        <h2>Design</h2>
+        <p>
+            While trying out Legend of the Outlaw Mage a while ago, I noticed something a bit odd for me about the controls. It seemed to me that the game had seemed to actually encourage a "claw grip" to controller play, especially as aiming required the use of the right stick yet casting spells (which were WHY you wanted to aim) also required the use of face buttons (XYAB). This meant that, with a more typical grip of the controller, aiming a spell would require the use of your right thumb in two separate places at the same time. I stuck around at the Guildhall's pop-up for a bit to observe other people play this game, and I did see that, because of this odd control quirk, many players ended up just forgoing the use of the right stick entirely, "locking" their aim of a spell in one direction and casting spells the same way each time. To preface, "claw grip" is when you move your right index finger from hovering over the bumper/trigger buttons to press the face buttons instead of your thumb, and while I will say that this does let you play the game to full effectiveness, I don't believe I am the only one who feels that this is an awkward grip to use. This was also not a problem that rebinding controls could easily fix, a controller simply does not have enough buttons in the right places to support a different layout (this game was quite interesting in how gameplay often required consistent use of both bumpers and both triggers).
+        </p>
+        <figure>
+            <img src="https://esportshealthcare.b-cdn.net/wp-content/uploads/2020/06/PS4.png" alt="...">
+            <figcaption>Visual of the claw grip, specifically from a healthcare site warning about its dangers!</figcaption>
+        </figure>
+        <p>
+            It seemed to me that this odd controller design rises out of how this game appears to be originally designed for keyboard and mouse, which tends to be a much easier playstyle for dealing with a large amount of available keybinds + aiming. The game purports "full gamepad support" on its Steam page, and while this is technically true, I think that the game could do much better with attempting to reduce the amount of separate dedicated buttons. That is not to say "remove the ability to use many spells". You could simply add a more contextual approach for casting spells, like instead of having 3 buttons for casting 3 different spells, the 3 spells are condensed into 2 buttons: 1 button to cast a selected spell and 1 other button to scroll through a simple list of them.
+        </p>
+        <figure>
+            <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1702990/ss_4258ced72fc7c96d5693b85c8ea686d38e14197b.1920x1080.jpg?t=1709307994" alt="...">
+            <figcaption>All gameplay images on the Steam page depict a keyboard setup, suggesting it was their preferred default.</figcaption>
+        </figure>
+        <p>
+            While I do feel like there could be tradeoffs in this approach (perhaps in speed of using many different spells at once?), I feel like it's a much better alternative to having players ignore the ability to aim entirely. I'd say that I never really thought about control schemes like this before I played Iron Bramble (the sequel to a game massively important for my understanding of game dev). Its predecessor game, Rusted Moss, was also primarily designed for mouse and keyboard, and while the game did offer controller support, I was not the preferred method of experience (there's even a disclaimer at the beginning of the game for this!). This was because, unlike mouse and keyboard, players could not jump (with the A button) and aim their gun (with the right stick) at the same time, a "claw grip" situation just like Legend of the Outlaw Mage. While the developers did try to alleviate this with some slight in-built aim assist (so that aiming was less important for controller play), this was still imperfect, and controller players simply did not get to enjoy the incredibly smooth gameplay that keyboard/mouse had.
+        </p>
+    
+        <p>
+            Yet Iron Bramble seemed to fix this entirely, and I do speak from personal experience. For their demo, the devs came up with their own bindings for the game, notably dropping the heuristic of "jump button is A/B" mentality and mapping the jump to the left bumper. This freed up the right thumb to always be able to stay on the right stick, and while the game does have some nigh-inescapable differences between controller and mouse/keyboard (ex: there is no cursor on screen so controller players need to use a sort of "aim lock" feature to aim at a specific point rather than a direction), I've found that gameplay is really capable of being extremely smooth still. It is because of this that I've taken much more interested in the way that key/button bindings are put together in games now, and what could possibly make something really feel good for players.
+        </p>
+        <figure>
+            <img src="c:\PROGRA~2\Steam\userdata\122505~1\760\remote\4634780\SCREEN~1\202612~1.JPG" alt="...">
+            <figcaption>The new "Agile" preset Iron Bramble introduced, specifically aiming to remove the need for claw grip.</figcaption>
+        </figure>
+    
+    </main>
+</body>
+</html>
